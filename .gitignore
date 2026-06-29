@@ -1,0 +1,39 @@
+# ==========================================
+# CRITICAL SECURITY: Hide Secret Keys
+# ==========================================
+.env
+*.env
+env/
+ENV/
+
+# ==========================================
+# Python Environment & Cache
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+bin/
+include/
+lib/
+share/
+
+# ==========================================
+# IDE and System Files
+# ==========================================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# Streamlit Specific
+# ==========================================
+.streamlit/cron.yaml
+.streamlit/secrets.toml

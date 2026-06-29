@@ -1,0 +1,12 @@
+# Core Agent & LLM Integration
+google-generativeai>=0.4.0
+
+# Model Context Protocol (MCP) SDK
+mcp>=1.0.0
+
+# Frontend UI - Chosen for rapid, reliable hackathon deployment
+streamlit>=1.32.0
+plotly>=5.18.0
+
+# Environment Variable Management
+python-dotenv>=1.0.0
