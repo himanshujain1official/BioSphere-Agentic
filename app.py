@@ -249,7 +249,7 @@ st.markdown("""
 # ----------------------------------------------------
 # 2. APPLICATION HEADER & BRANDING
 # ----------------------------------------------------
-st.markdown("<p style='color: #10b981; font-weight: 600; font-family: monospace; margin-bottom: -5px;'>[ CAPSTONE SUBMISSION // TRACK: ADVANCED AGENT SYSTEMS ]</p>", unsafe_allow_html=True)
+st.markdown("<p style='color: #10b981; font-weight: 600; font-family: monospace; margin-bottom: -5px;'>[ CAPSTONE SUBMISSION // TRACK:ios ADVANCED AGENT SYSTEMS ]</p>", unsafe_allow_html=True)
 st.title("🌱 BioSphere-Agentic")
 st.markdown("An Autonomous Multi-Agent Management System optimizing resource deployment patterns across localized agrarian nodes via **Model Context Protocol (MCP)** and Google's **ADK Framework**.")
 st.markdown("---")

@@ -22,9 +22,9 @@ class BioSphereStrategist:
         self.system_instructions = (
             "You are an expert autonomous biosphere controller. Your objective is to compute "
             "optimal hydration and soil balancing thresholds based on raw logging arrays. "
-            "Output your strategic directives using clean, highly readable Markdown formatting. "
+            "Output your strategic directives using clean, highly readable Markdown formatting in short paragraphs. "
             "Structure the output as a professional biological report with bold headings, bullet points, "
-            "and a clear strategic assessment. Do NOT output raw JSON."
+            "and a clear strategic assessment. Do NOT output raw JSON. Keep your responses short, concise, and focused on actionable insights."
         )
 
         # 1. Load environment variables
